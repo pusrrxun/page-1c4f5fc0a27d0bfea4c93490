@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "e9cd97edf82cfdfcf838a400",
+  "owner": "pusrrxun",
+  "repo": "page-1c4f5fc0a27d0bfea4c93490",
+  "title": "HashCloud",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "1c4f5fc0a27d0bfea4c93490",
+      "a": "HashCloud",
+      "b": "机场官网线路发布页",
+      "entity": "HashCloud",
+      "brand": "HashCloud",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "a48a0f6e0a0e9f252bc781f4eed0fd927984db7cfff60b201d57ac698c6ea6a1",
+      "content": {
+        "primary_entity": "HashCloud",
+        "keyword1": "HashCloud",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，再导入订阅链接完成配置。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "按设备与用量选好套餐，导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "选对套餐，连上更快",
+          "AI_DESCRIPTION": "，套餐分为基础版、旗舰版与团队版，月付价格分别为 ¥15、¥35 和 ¥85，年付分别按 ¥150、¥350 和 ¥850 计费。基础版提供每月 100GB 流量和 3 台设备，旗舰版提升到 300GB 与 5 台设备并加入 IPLC 专线游戏加速，团队版则提供 1000GB 和 20 台设备，适合小型工作室。客户端覆盖 Windows、macOS、Android、iOS 和路由器系统，导入订阅后即可按设备文档完成连接。",
+          "AI_FAQ_ANSWER_1": "基础版 3 台，旗舰版 5 台，团队版 20 台。超出后可升级套餐，或先在旧设备上退出登录再切换。",
+          "AI_FAQ_ANSWER_2": "基础版 100GB，旗舰版 300GB，团队版 1000GB。观看高清视频或日常办公，300GB 通常够单月使用。",
+          "AI_FAQ_ANSWER_3": "支持，年付基础版 ¥150、旗舰版 ¥350、团队版 ¥850，折合每月比月付更省。",
+          "AI_FAQ_ANSWER_4": "在应用内粘贴订阅链接即可，客户端会自动拉取节点列表；更换设备时重新导入相同链接。",
+          "AI_FAQ_ANSWER_5": "旗舰版带 IPLC 专线游戏加速优化，适合对延迟敏感的游戏场景；基础版为普通线路节点池，日常浏览与流媒体足够。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "一个套餐能同时登录几台设备？",
+          "AI_FAQ_QUESTION_2": "每月流量用完后会怎样？",
+          "AI_FAQ_QUESTION_3": "支持按年付费吗？",
+          "AI_FAQ_QUESTION_4": "订阅链接怎么导入客户端？",
+          "AI_FAQ_QUESTION_5": "玩游戏选哪个套餐更合适？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "从设备数量、流量额度和线路类型三个角度评估套餐。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版 3 台、旗舰版 5 台、团队版 20 台，按常用设备数挑。",
+          "AI_FEATURE_TITLE_1": "看设备数量",
+          "AI_FEATURE_TEXT_2": "每月 100GB 到 1000GB 三档，流量需求决定升级与否。",
+          "AI_FEATURE_TITLE_2": "看流量额度",
+          "AI_FEATURE_TEXT_3": "普通线路池与 IPLC 专线可选，游戏加速优先旗舰版。",
+          "AI_FEATURE_TITLE_3": "看线路类型",
+          "AI_GUIDE_INTRO": "从确认需求到完成订阅，按三步操作。",
+          "AI_GUIDE_TITLE": "配置步骤",
+          "AI_HERO_INTRO": "HashCloud 提供基础版、旗舰版与团队版三档套餐，覆盖 Windows、macOS、Android、iOS 和路由器系统。按设备数量与每月流量挑选合适方案，导入订阅即可开始使用。",
+          "AI_HERO_SUBTITLE": "多档套餐，按需选择",
+          "AI_HIGHLIGHT_1": "三档套餐可选",
+          "AI_HIGHLIGHT_2": "月付年付都支持",
+          "AI_HIGHLIGHT_3": "多平台客户端",
+          "AI_PLANS_INTRO": "基础版 ¥15/月含 100GB，旗舰版 ¥35/月含 300GB 与 IPLC 专线，团队版 ¥85/月含 1000GB 与 20 台设备，年付分别 ¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "先看常用设备数量与每月流量，在基础版、旗舰版和团队版之间选定一档。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_2": "确认设备系统是否有对应客户端，并检查同时在线设备数是否满足需要。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_3": "在客户端中粘贴订阅链接，按对应设备文档完成导入与节点选择。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "HashCloud 套餐一览"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "rq5nxf.cn",
+    "host": "rq5nxf.cn"
+  },
+  "file_hashes": {
+    "index.html": "fc08523bd4ad7aa42dbfab21a34722c614ebeb6d8c00315383a505b26576d2bd",
+    "sitemap.xml": "7df8e5faeb411d3674faf1c3c02241fc2fb8ab08346e313a7b1eae4aec56a196",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "03661883bcc91436e07ce7682453f6241e029a718703fc2a9537ac420eb789d2",
+    "robots.txt": "b3d8be058ef9793bd3a5a8a858c229bd66c3bd9db9534d3a3f2b3b44ab6015db",
+    "e218d8f8d1d6455256c1dec11f1ed020.txt": "c9ff38b15c78f2dc07fd176c3960dd3e049a9bd7065b2131dfff34f986ba4203"
+  },
+  "revision": "05cfa457798b4957bf8bb767be30d6ffbad47a1a67d3f9328a3e94b5d8b0c42a"
+}
